@@ -28,140 +28,160 @@ body { background: var(--bg); color: var(--t); min-height: 100vh; font-size: 15p
 .btn-o { background: transparent; border: 2px solid var(--b); color: var(--t); } .btn-o:hover { background: #f1f5f9; border-color: #cbd5e1; box-shadow: none; }
 .btn-sm { padding: 8px 16px; font-size: 13px; border-radius: 8px; width: auto; }
 
-header { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--b); padding: 12px 30px; display: flex; justify-content: space-between; align-items: center; position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; flex-wrap: wrap; gap: 15px; }
-.logo h1 { display: flex; align-items: center; gap: 15px; margin: 0; }
-.logo-img { height: 45px; width: auto; object-fit: contain; }
+header { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--b); padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; flex-wrap: wrap; gap: 15px; }
+.logo h1 { display: flex; align-items: center; gap: 10px; margin: 0; }
+.logo-img { height: 40px; width: auto; object-fit: contain; }
 .ui { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 
-.screen { display: none; position: fixed; top: 70px; left: 0; width: 100%; height: calc(100vh - 70px); overflow-y: auto; background: var(--bg); z-index: 10; padding: 30px; }
+.screen { display: none; position: fixed; top: 65px; left: 0; width: 100%; height: calc(100vh - 65px); overflow-y: auto; background: var(--bg); z-index: 10; padding: 20px; }
 .screen.active { display: block; animation: slideIn 0.3s ease; }
 @keyframes slideIn { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: translateX(0); } }
 .screen-content { max-width: 1000px; margin: 0 auto; width: 100%; padding-bottom: 50px; }
 
-#home-screen { display: flex; flex-direction: column; align-items: center; justify-content: center; height: calc(100vh - 70px); }
-.home-title { text-align: center; margin-bottom: 40px; }
-.home-title h2 { font-size: 32px; font-weight: 800; color: var(--t); margin-bottom: 10px; letter-spacing: -1px; }
-.home-title p { font-size: 16px; color: var(--m); max-width: 500px; margin: 0 auto; }
-.menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; width: 100%; max-width: 900px; }
-.menu-card { background: var(--c); border-radius: 20px; padding: 30px 24px; text-align: center; box-shadow: var(--sh); border: 2px solid var(--b); cursor: pointer; transition: all 0.3s ease; display: flex; flex-direction: column; align-items: center; gap: 15px; }
-.menu-card:hover { transform: translateY(-8px); box-shadow: var(--shl); border-color: var(--p); }
-.menu-card .icon-box { width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 28px; margin-bottom: 5px; transition: 0.3s; }
+#home-screen { display: flex; flex-direction: column; align-items: center; justify-content: center; height: calc(100vh - 65px); }
+.home-title { text-align: center; margin-bottom: 30px; padding: 0 10px; }
+.home-title h2 { font-size: 26px; font-weight: 800; color: var(--t); margin-bottom: 10px; letter-spacing: -1px; }
+.home-title p { font-size: 14px; color: var(--m); max-width: 500px; margin: 0 auto; }
+.menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; width: 100%; max-width: 900px; }
+.menu-card { background: var(--c); border-radius: 16px; padding: 20px 16px; text-align: center; box-shadow: var(--sh); border: 2px solid var(--b); cursor: pointer; transition: all 0.3s ease; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.menu-card:hover { transform: translateY(-5px); box-shadow: var(--shl); border-color: var(--p); }
+.menu-card .icon-box { width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; margin-bottom: 5px; transition: 0.3s; }
 .menu-card:hover .icon-box { transform: scale(1.1); }
-.menu-card h3 { font-size: 18px; font-weight: 700; color: var(--t); }
-.menu-card p { font-size: 13px; color: var(--m); line-height: 1.4; }
+.menu-card h3 { font-size: 16px; font-weight: 700; color: var(--t); }
+.menu-card p { font-size: 12px; color: var(--m); line-height: 1.4; }
 .card-abrir .icon-box { background: #e0e7ff; color: var(--p); }
 .card-lider .icon-box { background: #d1fae5; color: var(--s); }
 .card-manut .icon-box { background: #fef3c7; color: var(--w); }
 
-.back-btn { display: inline-flex; align-items: center; gap: 8px; color: var(--m); font-weight: 600; font-size: 14px; cursor: pointer; margin-bottom: 20px; background: none; border: none; padding: 0; transition: 0.2s; }
+.back-btn { display: inline-flex; align-items: center; gap: 8px; color: var(--m); font-weight: 600; font-size: 13px; cursor: pointer; margin-bottom: 15px; background: none; border: none; padding: 0; transition: 0.2s; }
 .back-btn:hover { color: var(--p); }
-.back-btn i { font-size: 16px; }
+.back-btn i { font-size: 14px; }
 
-.inner-tabs { display: flex; gap: 10px; margin-bottom: 25px; border-bottom: 2px solid var(--b); padding-bottom: 10px; }
-.inner-tab { background: transparent; border: none; font-size: 16px; font-weight: 600; color: var(--m); cursor: pointer; padding: 10px 20px; border-radius: 8px; transition: 0.2s; display: flex; align-items: center; gap: 8px; }
+.alert-restrito {
+  background: #fffbeb; border: 1px solid #fcd34d; border-radius: 10px;
+  padding: 12px 15px; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;
+  color: #92400e; box-shadow: 0 4px 6px -1px rgba(245, 158, 11, 0.1);
+}
+.alert-restrito i { font-size: 20px; color: #f59e0b; flex-shrink: 0; }
+.alert-restrito div { font-size: 12px; line-height: 1.4; }
+.alert-restrito strong { font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 2px; }
+
+.inner-tabs { display: flex; gap: 8px; margin-bottom: 20px; border-bottom: 2px solid var(--b); padding-bottom: 8px; overflow-x: auto; }
+.inner-tab { background: transparent; border: none; font-size: 14px; font-weight: 600; color: var(--m); cursor: pointer; padding: 8px 15px; border-radius: 8px; transition: 0.2s; display: flex; align-items: center; gap: 6px; white-space: nowrap; }
 .inner-tab:hover { color: var(--p); background: #f1f5f9; }
 .inner-tab.active { color: var(--p-dark); background: #e0e7ff; }
 .inner-pane { display: none; animation: fadeIn 0.3s ease; }
 .inner-pane.active { display: block; }
 @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 
-.card { background: var(--c); border-radius: var(--r); padding: 32px; box-shadow: var(--sh); margin-bottom: 24px; border: 1px solid var(--b); }
-.ch { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid var(--b); flex-wrap: wrap; gap: 15px; }
-.ch h2 { font-size: 20px; font-weight: 700; letter-spacing: -0.5px; }
-.cid { font-weight: 800; color: var(--p); font-size: 18px; background: #e0e7ff; padding: 4px 12px; border-radius: 8px; }
+.card { background: var(--c); border-radius: var(--r); padding: 20px; box-shadow: var(--sh); margin-bottom: 20px; border: 1px solid var(--b); }
+.ch { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px solid var(--b); flex-wrap: wrap; gap: 10px; }
+.ch h2 { font-size: 18px; font-weight: 700; letter-spacing: -0.5px; }
+.cid { font-weight: 800; color: var(--p); font-size: 16px; background: #e0e7ff; padding: 4px 10px; border-radius: 8px; }
 
-.row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.fg { margin-bottom: 20px; position: relative; }
-.fg label { display: block; margin-bottom: 8px; font-size: 14px; font-weight: 600; color: var(--t); }
-.fg input, .fg select, .fg textarea { width: 100%; padding: 14px 16px 14px 45px; border: 2px solid var(--b); border-radius: 10px; font-size: 15px; background: #f8fafc; color: var(--t); transition: all 0.2s; font-family: inherit; }
-.fg input:focus, .fg select:focus, .fg textarea:focus { outline: none; border-color: var(--p); background: #fff; box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1); }
-.fg textarea { padding-left: 16px; resize: vertical; min-height: 100px; }
-.fg i { position: absolute; left: 16px; top: 42px; color: var(--m); font-size: 16px; pointer-events: none; }
-.fg.full textarea { padding-top: 14px; }
-.fg select { padding-left: 16px; cursor: pointer; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.fg { margin-bottom: 15px; position: relative; }
+.fg label { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 600; color: var(--t); }
+.fg input, .fg select, .fg textarea { width: 100%; padding: 12px 12px 12px 40px; border: 2px solid var(--b); border-radius: 8px; font-size: 14px; background: #f8fafc; color: var(--t); transition: all 0.2s; font-family: inherit; }
+.fg input:focus, .fg select:focus, .fg textarea:focus { outline: none; border-color: var(--p); background: #fff; box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1); }
+.fg textarea { padding-left: 12px; resize: vertical; min-height: 80px; }
+.fg i { position: absolute; left: 12px; top: 38px; color: var(--m); font-size: 14px; pointer-events: none; }
+.fg.full textarea { padding-top: 12px; }
+.fg select { padding-left: 12px; cursor: pointer; }
 
-.rg { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
-.rl { display: flex; align-items: center; gap: 10px; padding: 12px 20px; border: 2px solid var(--b); border-radius: 10px; cursor: pointer; font-size: 14px; font-weight: 500; flex: 1 1 auto; justify-content: center; background: #f8fafc; transition: all 0.2s; }
+.rg { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+.rl { display: flex; align-items: center; gap: 8px; padding: 10px 15px; border: 2px solid var(--b); border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 500; flex: 1 1 auto; justify-content: center; background: #f8fafc; transition: all 0.2s; }
 .rl:hover { border-color: #cbd5e1; background: #fff; }
-.rl input[type="radio"] { width: 18px; height: 18px; accent-color: var(--p); cursor: pointer; }
+.rl input[type="radio"] { width: 16px; height: 16px; accent-color: var(--p); cursor: pointer; }
 
-.ci { background: var(--c); border-radius: var(--r); padding: 24px; margin-bottom: 16px; box-shadow: var(--sh); border: 1px solid var(--b); border-left: 6px solid var(--d); transition: 0.2s; }
+.ci { background: var(--c); border-radius: var(--r); padding: 18px; margin-bottom: 12px; box-shadow: var(--sh); border: 1px solid var(--b); border-left: 5px solid var(--d); transition: 0.2s; }
 .ci:hover { box-shadow: var(--shl); transform: translateY(-2px); }
 .ci.em-andamento { border-left-color: var(--w); }
 .ci.resolvido { border-left-color: var(--s); }
 .ci.arquivado, .ci.cancelado { border-left-color: var(--m); opacity: 0.8; }
-.ct { display: flex; justify-content: space-between; margin-bottom: 15px; flex-wrap: wrap; gap: 10px; }
-.sb { padding: 6px 14px; border-radius: 20px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; }
+.ct { display: flex; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px; }
+.sb { padding: 5px 12px; border-radius: 20px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; }
 .ba { background: #fee2e2; color: #b91c1c; } .bn { background: #fef3c7; color: #b45309; } .br { background: #d1fae5; color: #047857; } .bx { background: #f1f5f9; color: #475569; }
 
-.tag-complex { display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+.tag-complex { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 10px; font-weight: 700; text-transform: uppercase; }
 .comp-baixa { background: #dcfce7; color: #166534; }
 .comp-media { background: #fef3c7; color: #92400e; }
 .comp-alta { background: #fee2e2; color: #991b1b; }
 
-.cif { font-size: 14px; color: var(--m); margin-bottom: 15px; line-height: 1.6; }
+.cif { font-size: 13px; color: var(--m); margin-bottom: 12px; line-height: 1.5; }
 .cif strong { color: var(--t); }
-.cp { background: #f8fafc; padding: 16px; border-radius: 10px; font-size: 14px; margin-bottom: 16px; border: 1px solid var(--b); line-height: 1.6; }
-.aa { background: #f8fafc; padding: 20px; border-radius: 10px; margin-top: 20px; border: 1px dashed #cbd5e1; }
-.ar { display: flex; gap: 12px; align-items: flex-end; margin-top: 12px; flex-wrap: wrap; }
-.ar select, .ar input { flex: 1 1 200px; padding: 12px; border: 2px solid var(--b); border-radius: 8px; background: #fff; font-size: 14px; }
-.bg { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.cp { background: #f8fafc; padding: 12px; border-radius: 8px; font-size: 13px; margin-bottom: 12px; border: 1px solid var(--b); line-height: 1.5; }
+.aa { background: #f8fafc; padding: 15px; border-radius: 8px; margin-top: 15px; border: 1px dashed #cbd5e1; }
+.ar { display: flex; gap: 10px; align-items: flex-end; margin-top: 10px; flex-wrap: wrap; }
+.ar select, .ar input { flex: 1 1 150px; padding: 10px; border: 2px solid var(--b); border-radius: 8px; background: #fff; font-size: 13px; }
+.bg { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
 
-.dash { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-bottom: 25px; }
-.st { background: var(--c); padding: 24px; border-radius: var(--r); box-shadow: var(--sh); text-align: center; border: 2px solid var(--b); border-top: 5px solid var(--p); cursor: pointer; transition: all 0.2s; position: relative; }
-.st:hover { transform: translateY(-3px); box-shadow: var(--shl); }
-.st.active { border-color: var(--p); background: #f5f3ff; border-top-width: 5px; }
+.dash { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.st { background: var(--c); padding: 18px; border-radius: var(--r); box-shadow: var(--sh); text-align: center; border: 2px solid var(--b); border-top: 4px solid var(--p); cursor: pointer; transition: all 0.2s; position: relative; }
+.st:hover { transform: translateY(-2px); box-shadow: var(--shl); }
+.st.active { border-color: var(--p); background: #f5f3ff; border-top-width: 4px; }
 .st.a { border-top-color: var(--d); } .st.n { border-top-color: var(--w); } .st.r { border-top-color: var(--s); }
 .st.a.active { border-color: var(--d); background: #fef2f2; } .st.n.active { border-color: var(--w); background: #fffbeb; } .st.r.active { border-color: var(--s); background: #ecfdf5; }
-.st .num { font-size: 36px; font-weight: 800; line-height: 1; margin-bottom: 5px; }
+.st .num { font-size: 30px; font-weight: 800; line-height: 1; margin-bottom: 4px; }
 .st.a .num { color: var(--d); } .st.n .num { color: var(--w); } .st.r .num { color: var(--s); }
-.st .lbl { font-size: 12px; color: var(--m); text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px; }
+.st .lbl { font-size: 11px; color: var(--m); text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px; }
 
-.srch { position: relative; margin-bottom: 15px; }
-.srch i { position: absolute; left: 18px; top: 50%; transform: translateY(-50%); color: var(--m); font-size: 16px; }
-.srch input { width: 100%; padding: 16px 16px 16px 50px; border: 2px solid var(--b); border-radius: 12px; font-size: 15px; background: var(--c); transition: 0.2s; }
-.srch input:focus { outline: none; border-color: var(--p); box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1); }
+.srch { position: relative; margin-bottom: 12px; }
+.srch i { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: var(--m); font-size: 14px; }
+.srch input { width: 100%; padding: 14px 14px 14px 45px; border: 2px solid var(--b); border-radius: 10px; font-size: 14px; background: var(--c); transition: 0.2s; }
+.srch input:focus { outline: none; border-color: var(--p); box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1); }
 
-.timeline { display: flex; flex-direction: column; gap: 15px; margin-top: 25px; background: #f8fafc; padding: 20px; border-radius: 10px; border: 1px solid var(--b); }
-.tl-item { display: flex; gap: 15px; position: relative; }
-.tl-icon { width: 36px; height: 36px; border-radius: 50%; background: #e2e8f0; color: #94a3b8; display: flex; align-items: center; justify-content: center; flex-shrink: 0; z-index: 2; border: 3px solid #f8fafc; }
+.timeline { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid var(--b); }
+.tl-item { display: flex; gap: 12px; position: relative; }
+.tl-icon { width: 30px; height: 30px; border-radius: 50%; background: #e2e8f0; color: #94a3b8; display: flex; align-items: center; justify-content: center; flex-shrink: 0; z-index: 2; border: 2px solid #f8fafc; }
 .tl-item.done .tl-icon { background: var(--p); color: #fff; }
 .tl-item.current .tl-icon { background: var(--w); color: #fff; animation: pulse 2s infinite; }
 @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.4); } 70% { box-shadow: 0 0 0 10px rgba(245, 158, 11, 0); } 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); } }
-.tl-content h4 { font-size: 14px; margin-bottom: 4px; color: var(--t); }
-.tl-content p { font-size: 13px; color: var(--m); }
-.tl-item:not(:last-child)::after { content: ''; position: absolute; left: 17px; top: 36px; bottom: -15px; width: 2px; background: #e2e8f0; z-index: 1; }
+.tl-content h4 { font-size: 13px; margin-bottom: 2px; color: var(--t); }
+.tl-content p { font-size: 12px; color: var(--m); }
+.tl-item:not(:last-child)::after { content: ''; position: absolute; left: 14px; top: 30px; bottom: -12px; width: 2px; background: #e2e8f0; z-index: 1; }
 .tl-item.done:not(:last-child)::after { background: var(--p); }
 
 .modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(8px); display: none; justify-content: center; align-items: center; z-index: 2000; padding: 20px; }
 .modal.ativo { display: flex; animation: fadeIn 0.2s ease; }
-.box { background: var(--c); padding: 40px; border-radius: 20px; box-shadow: var(--shl); width: 100%; max-width: 420px; text-align: center; animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+.box { background: var(--c); padding: 30px 20px; border-radius: 16px; box-shadow: var(--shl); width: 100%; max-width: 380px; text-align: center; animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
 @keyframes slideUp { from { opacity: 0; transform: translateY(30px) scale(0.95); } to { opacity: 1; transform: translateY(0) scale(1); } }
-.box h2 { color: var(--t); margin-bottom: 10px; font-size: 24px; font-weight: 800; letter-spacing: -0.5px; }
-.box p { color: var(--m); margin-bottom: 25px; font-size: 15px; }
-.box .fg i { top: 45px; }
-.prt { background: #ecfdf5; border: 2px dashed var(--s); border-radius: 12px; padding: 20px; margin-bottom: 25px; }
-.prt .lb { font-size: 12px; color: var(--s); font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
-.prt .nm { font-size: 32px; font-weight: 800; color: var(--s); }
+.box h2 { color: var(--t); margin-bottom: 8px; font-size: 20px; font-weight: 800; letter-spacing: -0.5px; }
+.box p { color: var(--m); margin-bottom: 20px; font-size: 14px; }
+.box .fg i { top: 42px; }
+.prt { background: #ecfdf5; border: 2px dashed var(--s); border-radius: 10px; padding: 15px; margin-bottom: 20px; }
+.prt .lb { font-size: 11px; color: var(--s); font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+.prt .nm { font-size: 28px; font-weight: 800; color: var(--s); }
 
-.footer-export { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 2px dashed var(--b); }
+.footer-export { text-align: center; margin-top: 30px; padding-top: 15px; border-top: 2px dashed var(--b); }
 
 @media(max-width: 900px) { .menu-grid { grid-template-columns: 1fr; max-width: 400px; } }
 @media(max-width: 768px) {
-  header { padding: 15px 20px; }
-  .screen { padding: 20px; top: 70px; }
-  .card { padding: 24px 20px; }
+  header { padding: 10px 15px; }
+  .screen { padding: 15px; top: 65px; }
+  .card { padding: 16px; }
   .row { grid-template-columns: 1fr; gap: 0; }
-  .dash { grid-template-columns: repeat(3, 1fr); }
-  .st .num { font-size: 28px; } .st { padding: 16px; }
-  .box { padding: 30px 20px; }
-  .home-title h2 { font-size: 26px; }
-  .inner-tabs { flex-direction: column; gap: 5px; border-bottom: none; }
-  .inner-tab { width: 100%; justify-content: center; border: 2px solid var(--b); }
+  .dash { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .st { padding: 12px; }
+  .st .num { font-size: 24px; }
+  .box { padding: 25px 15px; }
+  .home-title h2 { font-size: 22px; }
+  .inner-tabs { flex-direction: column; gap: 4px; border-bottom: none; }
+  .inner-tab { width: 100%; justify-content: center; border: 2px solid var(--b); padding: 10px; }
   .inner-tab.active { border-color: var(--p); }
-  .logo-img { height: 35px; }
+  .logo-img { height: 32px; }
+  .alert-restrito { flex-direction: column; text-align: center; gap: 8px; padding: 10px; }
 }
-@media(max-width: 480px) { .dash { grid-template-columns: 1fr; } .rl { padding: 12px; width: 100%; } }
+@media(max-width: 480px) { 
+  .dash { grid-template-columns: 1fr; } 
+  .rl { padding: 10px; width: 100%; } 
+  .home-title h2 { font-size: 20px; }
+  .home-title p { font-size: 12px; }
+  .menu-card { padding: 16px; }
+  .menu-card .icon-box { width: 50px; height: 50px; font-size: 20px; }
+  .menu-card h3 { font-size: 14px; }
+  .menu-card p { font-size: 11px; }
+}
 </style>
 </head>
 <body>
@@ -174,15 +194,15 @@ header { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); bord
     <div class="fg"><label>Senha</label><i class="fa-solid fa-lock"></i><input type="password" id="loginPass" placeholder="Sua senha"></div>
     <button type="button" id="btnEntrar" class="btn" style="margin-top:10px; width:100%;"><i class="fa-solid fa-arrow-right-to-bracket"></i> Entrar</button>
     <button type="button" id="btnCancelarLogin" class="btn btn-o" style="margin-top:10px; width:100%;">Cancelar</button>
-    <div id="msgLogin" style="margin-top:15px;font-size:14px;font-weight:600;"></div>
+    <div id="msgLogin" style="margin-top:15px;font-size:13px;font-weight:600;"></div>
   </div>
 </div>
 
 <div id="modal-sucesso" class="modal">
   <div class="box">
-    <div style="width:80px;height:80px;background:#ecfdf5;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;color:var(--s);font-size:40px;"><i class="fa-solid fa-check"></i></div>
+    <div style="width:70px;height:70px;background:#ecfdf5;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 15px;color:var(--s);font-size:30px;"><i class="fa-solid fa-check"></i></div>
     <h2>Chamado Criado!</h2>
-    <p>Sua solicitação foi enviada para a nuvem. Guarde o protocolo para acompanhar.</p>
+    <p>Sua solicitação foi enviada. Guarde o protocolo.</p>
     <div class="prt"><div class="lb">Protocolo</div><div class="nm" id="protocoloNumero"></div></div>
     <button type="button" id="btnFecharSucesso" class="btn btn-s" style="width:100%;">Entendido</button>
   </div>
@@ -191,13 +211,13 @@ header { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); bord
 <header>
   <div class="logo">
     <h1>
-      <img src="logo.png" alt="Combitrans" class="logo-img" onerror="this.outerHTML='<span style=\'font-size:20px; font-weight:bold; color:var(--p-dark);\'>Combitrans</span>'">
+      <img src="logo.png" alt="Combitrans" class="logo-img" onerror="this.outerHTML='<span style=\'font-size:16px; font-weight:bold; color:var(--p-dark);\'>Combitrans</span>'">
     </h1>
   </div>
   <div class="ui">
-    <div style="text-align:right;line-height:1.2;">
-      <div id="displayUserName" style="font-size:14px;font-weight:700;">Visitante</div>
-      <div id="displayUserRole" style="font-size:11px;color:var(--m);text-transform:uppercase;font-weight:600;">Solicitante</div>
+    <div style="text-align:right;line-height:1.1;">
+      <div id="displayUserName" style="font-size:12px;font-weight:700;">Visitante</div>
+      <div id="displayUserRole" style="font-size:10px;color:var(--m);text-transform:uppercase;font-weight:600;">Solicitante</div>
     </div>
     <button type="button" id="btnLoginLogout" class="btn btn-sm btn-o" style="display:none;"><i class="fa-solid fa-key"></i> Login</button>
   </div>
@@ -217,12 +237,12 @@ header { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); bord
     <div class="menu-card card-lider" onclick="window.acessarPainel('lider')">
       <div class="icon-box"><i class="fa-solid fa-clipboard-list"></i></div>
       <h3>Painel do Líder</h3>
-      <p>Gerencie equipes, atribua chamados e valide soluções.</p>
+      <p>Uso exclusivo dos colaboradores (Líderes e Coordenadores).</p>
     </div>
     <div class="menu-card card-manut" onclick="window.acessarPainel('manutentor')">
       <div class="icon-box"><i class="fa-solid fa-wrench"></i></div>
       <h3>Minhas Tarefas</h3>
-      <p>Acesse os chamados atribuídos e registre soluções.</p>
+      <p>Uso exclusivo dos manutentores técnicos.</p>
     </div>
   </div>
 </div>
@@ -271,40 +291,22 @@ header { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); bord
           <div class="fg"><label>Emissor</label><i class="fa-solid fa-user-circle"></i><input type="text" id="emissor" placeholder="Seu nome completo"></div>
         </div>
         <div class="fg"><label>Data e Hora</label><i class="fa-regular fa-calendar"></i><input type="datetime-local" id="dataHora"></div>
-        <div class="fg full"><label>Descrição do Problema</label><textarea id="problema" rows="4" placeholder="Descreva detalhadamente..."></textarea></div>
-        <button type="button" id="btnAbrirChamado" class="btn btn-s" style="width:100%;margin-top:10px;padding:16px;"><i class="fa-solid fa-paper-plane"></i> Abrir Chamado</button>
+        <div class="fg full"><label>Descrição do Problema</label><textarea id="problema" rows="3" placeholder="Descreva detalhadamente..."></textarea></div>
+        <button type="button" id="btnAbrirChamado" class="btn btn-s" style="width:100%;margin-top:10px;padding:14px;"><i class="fa-solid fa-paper-plane"></i> Abrir Chamado</button>
       </div>
     </div>
     <div id="sub-pane-acomp" class="inner-pane">
       <div class="card">
         <div class="ch">
           <h2>Acompanhar Chamados</h2>
-          <span style="font-size:13px;color:var(--m);font-weight:500;">Filtrado por setor</span>
+          <!-- Removido o select de filtro. Agora mostra o setor fixo. -->
+          <span id="labelSetorFixo" style="font-size:12px;color:var(--m);font-weight:500;">Carregando...</span>
         </div>
-        <div class="row" style="margin-bottom:15px;">
-          <div class="fg" style="margin-bottom:0;">
-            <select id="filtroSetor" style="padding-left:16px;">
-              <option value="">Todos os setores</option>
-              <option value="Tecnologia da informação">Tecnologia da informação</option>
-              <option value="Logística">Logística</option>
-              <option value="Monitoramento">Monitoramento</option>
-              <option value="Recepção">Recepção</option>
-              <option value="Compras">Compras</option>
-              <option value="Administrativo">Administrativo</option>
-              <option value="RH">RH</option>
-              <option value="Copa">Copa</option>
-              <option value="Expedição">Expedição</option>
-              <option value="Novos negócios">Novos negócios</option>
-              <option value="Almoxarifado">Almoxarifado</option>
-              <option value="Coordenação">Coordenação</option>
-              <option value="QSMS">QSMS</option>
-              <option value="Sala do operacional">Sala do operacional</option>
-              <option value="Copa porto">Copa porto</option>
-            </select>
-          </div>
-          <div class="fg" style="margin-bottom:0; position:relative;">
-            <i class="fa-solid fa-magnifying-glass" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--m);"></i>
-            <input type="number" id="buscaProtocolo" placeholder="Buscar protocolo..." style="padding-left:45px;">
+        
+        <div class="row" style="margin-bottom:12px;">
+          <div class="fg" style="margin-bottom:0; position:relative; grid-column: span 2;">
+            <i class="fa-solid fa-magnifying-glass" style="position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--m);"></i>
+            <input type="number" id="buscaProtocolo" placeholder="Buscar protocolo..." style="padding-left:40px;">
           </div>
         </div>
         <div id="lista-meus"></div>
@@ -317,6 +319,14 @@ header { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); bord
   <div class="screen-content">
     <button class="back-btn" onclick="window.irPara('home-screen')"><i class="fa-solid fa-arrow-left"></i> Voltar ao Início</button>
     
+    <div class="alert-restrito">
+      <i class="fa-solid fa-shield-halved"></i>
+      <div>
+        <strong>Área Restrita</strong>
+        Este painel é de uso exclusivo dos colaboradores da manutenção.
+      </div>
+    </div>
+
     <div class="dash" id="dashboard-lider"></div>
     <div class="srch"><i class="fa-solid fa-magnifying-glass"></i><input type="text" id="buscaLider" placeholder="Buscar por ID, setor ou emissor..."></div>
     
@@ -331,6 +341,15 @@ header { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); bord
 <div id="tela-manutentor" class="screen">
   <div class="screen-content">
     <button class="back-btn" onclick="window.irPara('home-screen')"><i class="fa-solid fa-arrow-left"></i> Voltar ao Início</button>
+    
+    <div class="alert-restrito">
+      <i class="fa-solid fa-shield-halved"></i>
+      <div>
+        <strong>Área Restrita</strong>
+        Esta tela é de uso exclusivo dos colaboradores da manutenção técnica.
+      </div>
+    </div>
+
     <div id="lista-manutentor"></div>
   </div>
 </div>
@@ -360,7 +379,6 @@ window.addEventListener('firebaseReady', () => {
   
   function $(id){ return document.getElementById(id); }
 
-  // ================= CONEXÃO EM TEMPO REAL =================
   const chamadosRef = ref(db, 'chamados');
   onValue(chamadosRef, (snapshot) => {
     const data = snapshot.val();
@@ -378,13 +396,11 @@ window.addEventListener('firebaseReady', () => {
     
     $('numChamadoDisplay').textContent = '#' + String(contadorLocal).padStart(4, '0');
     
-    // Atualiza as telas em tempo real
     renderMeus();
     if(userLogado && userLogado.perfil === 'lider') window.renderLider();
     if(userLogado && userLogado.perfil === 'manutentor') window.renderManutentor();
   });
 
-  // ================= NAVEGAÇÃO E LOGIN =================
   window.irPara = function(idTela){
     document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
     $(idTela).classList.add('active');
@@ -399,7 +415,10 @@ window.addEventListener('firebaseReady', () => {
     if(aba === 'form') { $('sub-pane-form').classList.add('active'); $('tab-btn-form').classList.add('active'); } 
     else {
       $('sub-pane-acomp').classList.add('active'); $('tab-btn-acomp').classList.add('active');
-      $('filtroSetor').value = localStorage.getItem('ultimoSetorVisitante') || '';
+      
+      const setorSalvo = localStorage.getItem('ultimoSetorVisitante') || '';
+      $('labelSetorFixo').innerHTML = setorSalvo ? `<i class="fa-solid fa-filter"></i> Filtrando por: <strong>${setorSalvo}</strong>` : `<i class="fa-solid fa-triangle-exclamation" style="color:#f59e0b;"></i> Nenhum setor registrado. Abra um chamado primeiro.`;
+      
       $('buscaProtocolo').value = '';
       renderMeus();
     }
@@ -445,7 +464,6 @@ window.addEventListener('firebaseReady', () => {
     }
   }
 
-  // ================= CRIAR CHAMADO =================
   document.getElementById('btnAbrirChamado').addEventListener('click', function(){
     const tipo = document.querySelector('input[name="tipo"]:checked'); if(!tipo) { alert('Selecione o tipo de manutenção.'); return; }
     const setor = $('setor').value, emissor = $('emissor').value.trim(), dataHora = $('dataHora').value, problema = $('problema').value.trim();
@@ -466,15 +484,30 @@ window.addEventListener('firebaseReady', () => {
     }).catch(err => { alert('Erro ao salvar no banco: ' + err.message); });
   });
 
-  // ================= RENDERIZAÇÃO =================
   function renderMeus(){
-    const setorFiltro = $('filtroSetor').value, buscaProtocolo = $('buscaProtocolo').value.trim(), L = $('lista-meus'); L.innerHTML = '';
-    let resultados = chamadosNuvem;
-    if(buscaProtocolo) { const num = parseInt(buscaProtocolo); if(!isNaN(num)) resultados = chamadosNuvem.filter(x => x.id === num); else resultados = []; } 
-    else if(setorFiltro) resultados = chamadosNuvem.filter(x => x.setor === setorFiltro);
+    // Pega o setor fixo salvo na memória do navegador
+    const setorFixo = localStorage.getItem('ultimoSetorVisitante') || '';
+    const buscaProtocolo = $('buscaProtocolo').value.trim();
+    const L = $('lista-meus'); L.innerHTML = '';
+
+    // Se não tiver setor salvo, mostra um aviso
+    if(!setorFixo) {
+      L.innerHTML = `<div class="card" style="text-align:center;padding:40px 15px;color:var(--m);"><i class="fa-solid fa-triangle-exclamation" style="font-size:36px;color:#f59e0b;margin-bottom:12px;"></i><p style="font-size:13px;">Você ainda não abriu nenhum chamado neste navegador. Abra um chamado para visualizar os acompanhamentos do seu setor.</p></div>`;
+      return;
+    }
+
+    // Filtra primeiro pelo setor salvo
+    let resultados = chamadosNuvem.filter(x => x.setor === setorFixo);
+
+    // Se tiver busca por protocolo, aplica em cima do resultado do setor
+    if(buscaProtocolo) { 
+      const num = parseInt(buscaProtocolo); 
+      if(!isNaN(num)) resultados = resultados.filter(x => x.id === num); 
+      else resultados = []; 
+    }
 
     if(resultados.length === 0){
-      L.innerHTML = `<div class="card" style="text-align:center;padding:60px 20px;color:var(--m);"><i class="fa-solid fa-search" style="font-size:48px;color:#cbd5e1;margin-bottom:15px;"></i><p>${buscaProtocolo ? 'Nenhum chamado encontrado.' : (setorFiltro ? 'Nenhum chamado para o setor ' + setorFiltro : 'Selecione um setor ou busque um protocolo.')}</p></div>`;
+      L.innerHTML = `<div class="card" style="text-align:center;padding:40px 15px;color:var(--m);"><i class="fa-solid fa-search" style="font-size:36px;color:#cbd5e1;margin-bottom:12px;"></i><p style="font-size:13px;">${buscaProtocolo ? 'Nenhum chamado encontrado com este protocolo no seu setor.' : 'Nenhum chamado pendente para o setor ' + setorFixo + '.'}</p></div>`;
       return;
     }
     resultados.sort((a,b) => b.id - a.id).forEach(c => L.appendChild(criarCardVisitante(c)));
@@ -489,21 +522,21 @@ window.addEventListener('firebaseReady', () => {
     let htmlComp = '';
     if(c.complexidade && c.complexidade !== 'Não definida') {
       let cc = c.complexidade === 'Baixa' ? 'comp-baixa' : (c.complexidade === 'Média' ? 'comp-media' : 'comp-alta');
-      htmlComp = `<span class="tag-complex ${cc}" style="margin-left:10px;"><i class="fa-solid fa-layer-group"></i> ${c.complexidade}</span>`;
+      htmlComp = `<span class="tag-complex ${cc}" style="margin-left:8px;"><i class="fa-solid fa-layer-group"></i> ${c.complexidade}</span>`;
     }
 
     let h = `
-      <div class="ct"><div><span class="cid" style="font-size:16px;">#${String(c.id).padStart(4,'0')}</span>${htmlComp}</div><span class="sb ${bc}">${statusAmigavel}</span></div>
-      <div class="cif"><p style="margin-bottom:6px;"><i class="fa-solid fa-tag" style="width:16px;"></i> <strong>Tipo:</strong> ${c.tipo}</p><p style="margin-bottom:6px;"><i class="fa-solid fa-building" style="width:16px;"></i> <strong>Setor:</strong> ${c.setor}</p><p><i class="fa-solid fa-user" style="width:16px;"></i> <strong>Emissor:</strong> ${c.emissor}</p></div>
+      <div class="ct"><div><span class="cid" style="font-size:14px;">#${String(c.id).padStart(4,'0')}</span>${htmlComp}</div><span class="sb ${bc}">${statusAmigavel}</span></div>
+      <div class="cif"><p style="margin-bottom:4px;"><i class="fa-solid fa-tag" style="width:14px;"></i> <strong>Tipo:</strong> ${c.tipo}</p><p style="margin-bottom:4px;"><i class="fa-solid fa-building" style="width:14px;"></i> <strong>Setor:</strong> ${c.setor}</p><p><i class="fa-solid fa-user" style="width:14px;"></i> <strong>Emissor:</strong> ${c.emissor}</p></div>
       <div class="cp"><strong>Problema:</strong><br>${c.problema}</div>
       <div class="timeline">
-        <div class="tl-item done"><div class="tl-icon"><i class="fa-solid fa-check"></i></div><div class="tl-content"><h4>Chamado Aberto</h4><p>Recebemos sua solicitação.</p></div></div>
-        <div class="tl-item ${c.status !== 'Aberto' ? 'done' : 'current'}"><div class="tl-icon"><i class="fa-solid ${c.status !== 'Aberto' ? 'fa-check' : 'fa-clock'}"></i></div><div class="tl-content"><h4>Análise</h4><p>${c.manutentor ? 'Atribuído para ' + c.manutentor : 'Aguardando técnico.'}</p></div></div>
-        <div class="tl-item ${c.status === 'Resolvido' || c.status === 'Arquivado' ? 'done' : (c.status === 'Em Andamento' ? 'current' : '')}"><div class="tl-icon"><i class="fa-solid ${c.status === 'Resolvido' || c.status === 'Arquivado' ? 'fa-check' : 'fa-tools'}"></i></div><div class="tl-content"><h4>Manutenção</h4><p>${c.status === 'Em Andamento' ? 'Em execução.' : (c.status === 'Resolvido' || c.status === 'Arquivado' ? 'Executado.' : 'Pendente.')}</p></div></div>
-        <div class="tl-item ${c.status === 'Resolvido' || c.status === 'Arquivado' ? 'done' : ''}"><div class="tl-icon"><i class="fa-solid fa-flag-checkered"></i></div><div class="tl-content"><h4>Concluído</h4><p>${c.status === 'Resolvido' || c.status === 'Arquivado' ? 'Finalizado.' : 'Pendente.'}</p></div></div>
+        <div class="tl-item done"><div class="tl-icon"><i class="fa-solid fa-check" style="font-size:12px;"></i></div><div class="tl-content"><h4>Chamado Aberto</h4><p>Recebemos sua solicitação.</p></div></div>
+        <div class="tl-item ${c.status !== 'Aberto' ? 'done' : 'current'}"><div class="tl-icon"><i class="fa-solid ${c.status !== 'Aberto' ? 'fa-check' : 'fa-clock'}" style="font-size:12px;"></i></div><div class="tl-content"><h4>Análise</h4><p>${c.manutentor ? 'Atribuído para ' + c.manutentor : 'Aguardando técnico.'}</p></div></div>
+        <div class="tl-item ${c.status === 'Resolvido' || c.status === 'Arquivado' ? 'done' : (c.status === 'Em Andamento' ? 'current' : '')}"><div class="tl-icon"><i class="fa-solid ${c.status === 'Resolvido' || c.status === 'Arquivado' ? 'fa-check' : 'fa-tools'}" style="font-size:12px;"></i></div><div class="tl-content"><h4>Manutenção</h4><p>${c.status === 'Em Andamento' ? 'Em execução.' : (c.status === 'Resolvido' || c.status === 'Arquivado' ? 'Executado.' : 'Pendente.')}</p></div></div>
+        <div class="tl-item ${c.status === 'Resolvido' || c.status === 'Arquivado' ? 'done' : ''}"><div class="tl-icon"><i class="fa-solid fa-flag-checkered" style="font-size:12px;"></i></div><div class="tl-content"><h4>Concluído</h4><p>${c.status === 'Resolvido' || c.status === 'Arquivado' ? 'Finalizado.' : 'Pendente.'}</p></div></div>
       </div>
     `;
-    if(c.solucao) h += `<div class="aa" style="background:#ecfdf5; border-color:#6ee7b7; margin-top:25px;"><p style="color:#047857; font-weight:700; margin-bottom:8px;"><i class="fa-solid fa-wrench"></i> Solução por ${c.manutentor}:</p><p style="font-size:14px; color:#065f46;">${c.solucao}</p></div>`;
+    if(c.solucao) h += `<div class="aa" style="background:#ecfdf5; border-color:#6ee7b7; margin-top:20px;"><p style="color:#047857; font-weight:700; margin-bottom:6px; font-size:12px;"><i class="fa-solid fa-wrench"></i> Solução por ${c.manutentor}:</p><p style="font-size:13px; color:#065f46;">${c.solucao}</p></div>`;
     d.innerHTML = h; return d;
   }
 
@@ -520,12 +553,12 @@ window.addEventListener('firebaseReady', () => {
     if(filtroStatusAtivo) ativos = ativos.filter(x => x.status === filtroStatusAtivo);
     if(f) ativos = ativos.filter(x => String(x.id).includes(f) || x.setor.toLowerCase().includes(f) || x.emissor.toLowerCase().includes(f));
     const L = $('lista-lider'); L.innerHTML = '';
-    if(ativos.length === 0) L.innerHTML = '<div class="card" style="text-align:center;padding:60px 20px;color:var(--m);"><i class="fa-solid fa-check-circle" style="font-size:48px;color:var(--s);margin-bottom:15px;opacity:0.5;"></i><p>Nenhum chamado encontrado.</p></div>';
+    if(ativos.length === 0) L.innerHTML = '<div class="card" style="text-align:center;padding:40px 15px;color:var(--m);"><i class="fa-solid fa-check-circle" style="font-size:36px;color:var(--s);margin-bottom:12px;opacity:0.5;"></i><p style="font-size:13px;">Nenhum chamado encontrado.</p></div>';
     else ativos.sort((a,b) => b.id - a.id).forEach(x => L.appendChild(criarCard(x, 'lider')));
     
     const arq = chamadosNuvem.filter(x=>x.status==='Arquivado' || x.status==='Cancelado');
     if(arq.length > 0 && !f && !filtroStatusAtivo){
-      const h = document.createElement('h3'); h.textContent = `Histórico (${arq.length})`; h.style = 'margin:40px 0 20px; font-size:14px; color:var(--m); text-transform:uppercase; letter-spacing:1px;';
+      const h = document.createElement('h3'); h.textContent = `Histórico (${arq.length})`; h.style = 'margin:30px 0 15px; font-size:13px; color:var(--m); text-transform:uppercase; letter-spacing:1px;';
       L.appendChild(h); arq.sort((a,b) => b.id - a.id).slice(0,10).forEach(x => L.appendChild(criarCard(x, 'lider', true)));
     }
   };
@@ -536,7 +569,7 @@ window.addEventListener('firebaseReady', () => {
     if(!userLogado || userLogado.perfil !== 'manutentor') return;
     const meus = chamadosNuvem.filter(x=>x.manutentor===MANUTENTOR_NOME && x.status!=='Arquivado' && x.status!=='Cancelado');
     const L = $('lista-manutentor'); L.innerHTML = '';
-    if(meus.length === 0) L.innerHTML = '<div class="card" style="text-align:center;padding:60px 20px;color:var(--m);"><i class="fa-solid fa-mug-hot" style="font-size:48px;margin-bottom:15px;opacity:0.5;"></i><p>Você não tem tarefas pendentes.</p></div>';
+    if(meus.length === 0) L.innerHTML = '<div class="card" style="text-align:center;padding:40px 15px;color:var(--m);"><i class="fa-solid fa-mug-hot" style="font-size:36px;margin-bottom:12px;opacity:0.5;"></i><p style="font-size:13px;">Você não tem tarefas pendentes.</p></div>';
     else meus.sort((a,b) => b.id - a.id).forEach(x => L.appendChild(criarCard(x, 'manutentor')));
   };
 
@@ -547,44 +580,43 @@ window.addEventListener('firebaseReady', () => {
     let htmlComp = '';
     if(c.complexidade && c.complexidade !== 'Não definida') {
       let cc = c.complexidade === 'Baixa' ? 'comp-baixa' : (c.complexidade === 'Média' ? 'comp-media' : 'comp-alta');
-      htmlComp = `<span class="tag-complex ${cc}" style="margin-left:10px;"><i class="fa-solid fa-layer-group"></i> ${c.complexidade}</span>`;
+      htmlComp = `<span class="tag-complex ${cc}" style="margin-left:8px;"><i class="fa-solid fa-layer-group"></i> ${c.complexidade}</span>`;
     }
 
-    let h = `<div class="ct"><div><span class="cid" style="font-size:16px;">#${String(c.id).padStart(4,'0')}</span>${htmlComp}</div><span class="sb ${bc}">${c.status}</span></div><div class="cif"><p style="margin-bottom:6px;"><i class="fa-solid fa-tag" style="width:16px;"></i> <strong>Tipo:</strong> ${c.tipo}</p><p style="margin-bottom:6px;"><i class="fa-solid fa-building" style="width:16px;"></i> <strong>Setor:</strong> ${c.setor}</p><p><i class="fa-solid fa-user" style="width:16px;"></i> <strong>Emissor:</strong> ${c.emissor}</p></div><div class="cp"><strong>Problema:</strong><br>${c.problema}</div>`;
+    let h = `<div class="ct"><div><span class="cid" style="font-size:14px;">#${String(c.id).padStart(4,'0')}</span>${htmlComp}</div><span class="sb ${bc}">${c.status}</span></div><div class="cif"><p style="margin-bottom:4px;"><i class="fa-solid fa-tag" style="width:14px;"></i> <strong>Tipo:</strong> ${c.tipo}</p><p style="margin-bottom:4px;"><i class="fa-solid fa-building" style="width:14px;"></i> <strong>Setor:</strong> ${c.setor}</p><p><i class="fa-solid fa-user" style="width:14px;"></i> <strong>Emissor:</strong> ${c.emissor}</p></div><div class="cp"><strong>Problema:</strong><br>${c.problema}</div>`;
     
     if(leitura){
       h += `<div class="aa" style="background:#f8fafc; border-style:solid;">
-        ${c.manutentor?`<p style="margin-bottom:8px;"><strong>Manutentor:</strong> ${c.manutentor}</p>`:''}
-        ${c.solucao?`<p style="margin-bottom:15px;"><strong>Solução:</strong> ${c.solucao}</p>`:''}
+        ${c.manutentor?`<p style="margin-bottom:6px; font-size:12px;"><strong>Manutentor:</strong> ${c.manutentor}</p>`:''}
+        ${c.solucao?`<p style="margin-bottom:12px; font-size:12px;"><strong>Solução:</strong> ${c.solucao}</p>`:''}
         <div class="bg">
-          <button type="button" class="btn btn-o btn-sm" onclick="window.__baixarPDF('${c.firebaseId}')"><i class="fa-solid fa-file-pdf" style="color:#dc2626;"></i> Baixar PDF</button>
-          <button type="button" class="btn btn-d btn-sm" onclick="window.__excluir('${c.firebaseId}')"><i class="fa-solid fa-trash-can"></i> Excluir</button>
+          <button type="button" class="btn btn-o btn-sm" onclick="window.__baixarPDF('${c.firebaseId}')" style="font-size:11px; padding:6px 10px;"><i class="fa-solid fa-file-pdf" style="color:#dc2626;"></i> PDF</button>
+          <button type="button" class="btn btn-d btn-sm" onclick="window.__excluir('${c.firebaseId}')" style="font-size:11px; padding:6px 10px;"><i class="fa-solid fa-trash-can"></i> Excluir</button>
         </div>
       </div>`;
     } else if(ctx === 'lider'){
       if(c.status === 'Aberto') {
         h += `<div class="aa">
-          <label style="font-weight:700;color:var(--p);font-size:13px;text-transform:uppercase;margin-bottom:10px;display:block;">Definir Complexidade e Atribuir:</label>
+          <label style="font-weight:700;color:var(--p);font-size:11px;text-transform:uppercase;margin-bottom:8px;display:block;">Definir Complexidade e Atribuir:</label>
           <div class="ar" style="align-items:center;">
-            <select id="comp-${c.firebaseId}" style="flex:1; padding:12px; border:2px solid var(--b); border-radius:8px; font-weight:600;">
+            <select id="comp-${c.firebaseId}" style="flex:1; padding:10px; border:2px solid var(--b); border-radius:8px; font-weight:600; font-size:13px;">
               <option value="Baixa">Complexidade: Baixa</option>
               <option value="Média">Complexidade: Média</option>
               <option value="Alta">Complexidade: Alta</option>
             </select>
-            <button type="button" class="btn btn-w btn-sm" onclick="window.__atribuir('${c.firebaseId}')" style="height:45px;"><i class="fa-solid fa-share"></i> Atribuir</button>
+            <button type="button" class="btn btn-w btn-sm" onclick="window.__atribuir('${c.firebaseId}')" style="height:40px; font-size:12px;"><i class="fa-solid fa-share"></i> Atribuir</button>
           </div>
         </div>`;
       }
-      else if(c.status === 'Em Andamento') h += `<div class="aa" style="background:#fffbeb; border-color:#fcd34d;"><p style="font-size:14px;color:#b45309;"><i class="fa-solid fa-spinner fa-spin"></i> Em execução por <strong>${c.manutentor}</strong></p></div>`;
-      else if(c.status === 'Resolvido') h += `<div class="aa" style="background:#ecfdf5; border-color:#6ee7b7;"><p style="margin-bottom:15px;"><strong>Solução:</strong> ${c.solucao}</p><div class="bg"><button type="button" class="btn btn-s btn-sm" onclick="window.__validar('${c.firebaseId}')"><i class="fa-solid fa-file-pdf"></i> Validar e Baixar PDF</button></div></div>`;
+      else if(c.status === 'Em Andamento') h += `<div class="aa" style="background:#fffbeb; border-color:#fcd34d;"><p style="font-size:12px;color:#b45309;"><i class="fa-solid fa-spinner fa-spin"></i> Em execução por <strong>${c.manutentor}</strong></p></div>`;
+      else if(c.status === 'Resolvido') h += `<div class="aa" style="background:#ecfdf5; border-color:#6ee7b7;"><p style="margin-bottom:12px; font-size:12px;"><strong>Solução:</strong> ${c.solucao}</p><div class="bg"><button type="button" class="btn btn-s btn-sm" onclick="window.__validar('${c.firebaseId}')" style="font-size:11px; padding:6px 10px;"><i class="fa-solid fa-file-pdf"></i> Validar e Baixar PDF</button></div></div>`;
     } else if(ctx === 'manutentor'){
-      if(c.status === 'Em Andamento') h += `<div class="aa"><label style="font-weight:700;color:var(--p);font-size:13px;text-transform:uppercase;margin-bottom:10px;display:block;">Registrar Solução</label><div class="fg" style="margin-bottom:12px; position:relative;"><i class="fa-solid fa-user" style="position:absolute; left:14px; top:50%; transform:translateY(-50%); color:#94a3b8;"></i><input type="text" id="nome-man-${c.firebaseId}" placeholder="Seu nome (Manutentor)" style="width:100%; padding:12px 12px 12px 40px; border:2px solid var(--b); border-radius:8px; font-size:14px;"></div><input type="text" id="sol-${c.firebaseId}" placeholder="O que foi feito? (Solução)" style="width:100%;padding:12px;margin-bottom:12px;border:2px solid var(--b);border-radius:8px;font-size:14px;"><input type="text" id="ite-${c.firebaseId}" placeholder="Itens trocados (opcional)" style="width:100%;padding:12px;border:2px solid var(--b);border-radius:8px;font-size:14px;"><button type="button" class="btn btn-s btn-sm" style="margin-top:15px;width:100%;" onclick="window.__finalizar('${c.firebaseId}')">Concluir Serviço</button></div>`;
-      else if(c.status === 'Resolvido') h += `<div class="aa" style="background:#ecfdf5; border-color:#6ee7b7;"><p style="color:#047857;font-weight:700;"><i class="fa-solid fa-circle-check"></i> Concluído por ${c.manutentor}. Aguardando validação do líder.</p></div>`;
+      if(c.status === 'Em Andamento') h += `<div class="aa"><label style="font-weight:700;color:var(--p);font-size:11px;text-transform:uppercase;margin-bottom:8px;display:block;">Registrar Solução</label><div class="fg" style="margin-bottom:10px; position:relative;"><i class="fa-solid fa-user" style="position:absolute; left:12px; top:50%; transform:translateY(-50%); color:#94a3b8; font-size:13px;"></i><input type="text" id="nome-man-${c.firebaseId}" placeholder="Seu nome (Manutentor)" style="width:100%; padding:10px 10px 10px 35px; border:2px solid var(--b); border-radius:8px; font-size:13px;"></div><input type="text" id="sol-${c.firebaseId}" placeholder="O que foi feito? (Solução)" style="width:100%;padding:10px;margin-bottom:10px;border:2px solid var(--b);border-radius:8px;font-size:13px;"><input type="text" id="ite-${c.firebaseId}" placeholder="Itens trocados (opcional)" style="width:100%;padding:10px;border:2px solid var(--b);border-radius:8px;font-size:13px;"><button type="button" class="btn btn-s btn-sm" style="margin-top:12px;width:100%;font-size:12px; padding:10px;" onclick="window.__finalizar('${c.firebaseId}')">Concluir Serviço</button></div>`;
+      else if(c.status === 'Resolvido') h += `<div class="aa" style="background:#ecfdf5; border-color:#6ee7b7;"><p style="color:#047857;font-weight:700;font-size:12px;"><i class="fa-solid fa-circle-check"></i> Concluído por ${c.manutentor}. Aguardando validação.</p></div>`;
     }
     d.innerHTML = h; return d;
   }
 
-  // ================= AÇÕES (FIREBASE) =================
   window.__atribuir = function(firebaseId){ 
     const comp = $('comp-'+firebaseId).value;
     update(ref(db, 'chamados/' + firebaseId), {
@@ -628,7 +660,6 @@ window.addEventListener('firebaseReady', () => {
     }
   };
 
-  // ================= PDF =================
   async function getLogoBase64() {
     return new Promise((resolve) => {
       const img = new Image();
@@ -713,7 +744,6 @@ window.addEventListener('firebaseReady', () => {
     doc.save(`Comanda_${String(c.id).padStart(4,'0')}.pdf`);
   }
 
-  // ================= INICIALIZAÇÃO =================
   try { const s = sessionStorage.getItem('usuarioLogado'); if(s) userLogado = JSON.parse(s); } catch(e){}
   const now = new Date(); now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
   $('dataHora').value = now.toISOString().slice(0,16);
@@ -722,7 +752,6 @@ window.addEventListener('firebaseReady', () => {
   $('btnLoginLogout').addEventListener('click', window.toggleLogin);
   $('buscaLider').addEventListener('input', window.renderLider);
   $('buscaProtocolo').addEventListener('input', renderMeus);
-  $('filtroSetor').addEventListener('change', renderMeus);
   $('loginPass').addEventListener('keypress', e => { if(e.key==='Enter') document.getElementById('btnEntrar').click(); });
   $('modal-login').addEventListener('click', e => { if(e.target === $('modal-login')) fecharLogin(); });
   atualizarHeader();
@@ -730,11 +759,6 @@ window.addEventListener('firebaseReady', () => {
 </script>
 </body>
 </html>
-
-
-
-
-
 
 
 
