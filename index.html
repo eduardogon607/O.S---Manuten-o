@@ -237,7 +237,7 @@ header { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(12px); bord
     <div class="menu-card card-lider" onclick="window.acessarPainel('lider')">
       <div class="icon-box"><i class="fa-solid fa-clipboard-list"></i></div>
       <h3>Painel do Líder</h3>
-      <p>Uso exclusivo dos colaboradores (Líderes e Coordenadores).</p>
+      <p>Uso exclusivo dos colaboradores da Manutenção (Líderes e Coordenadores).</p>
     </div>
     <div class="menu-card card-manut" onclick="window.acessarPainel('manutentor')">
       <div class="icon-box"><i class="fa-solid fa-wrench"></i></div>
@@ -617,6 +617,7 @@ window.addEventListener('firebaseReady', () => {
     d.innerHTML = h; return d;
   }
 
+  
   window.__atribuir = function(firebaseId){ 
     const comp = $('comp-'+firebaseId).value;
     update(ref(db, 'chamados/' + firebaseId), {
@@ -625,6 +626,7 @@ window.addEventListener('firebaseReady', () => {
       complexidade: comp
     });
   };
+
 
   window.__finalizar = function(firebaseId){
     const nome = $('nome-man-'+firebaseId) ? $('nome-man-'+firebaseId).value.trim() : '', s = $('sol-'+firebaseId).value.trim(), it = $('ite-'+firebaseId) ? $('ite-'+firebaseId).value.trim() : '';
@@ -649,6 +651,7 @@ window.addEventListener('firebaseReady', () => {
     }
   };
 
+
   window.__baixarPDF = function(firebaseId) {
     const c = chamadosNuvem.find(x => x.firebaseId === firebaseId);
     if(c) gerarPDF(c);
@@ -659,6 +662,7 @@ window.addEventListener('firebaseReady', () => {
       remove(ref(db, 'chamados/' + firebaseId));
     }
   };
+
 
   async function getLogoBase64() {
     return new Promise((resolve) => {
@@ -675,6 +679,7 @@ window.addEventListener('firebaseReady', () => {
       img.onerror = () => resolve(null);
     });
   }
+
 
   window.exportarCSV = function() {
     if(chamadosNuvem.length === 0) { alert("Não há chamados para exportar."); return; }
@@ -712,6 +717,7 @@ window.addEventListener('firebaseReady', () => {
       doc.setFontSize(10); doc.setFont('helvetica', 'bold'); doc.text(`#${String(c.id).padStart(4,'0')}`, pageW - margin, 15, { align: 'right' });
     }
     
+
     y = 35; doc.setTextColor(31, 41, 55); doc.setFont('helvetica', 'bold'); doc.setFontSize(16);
     doc.text(`Comanda de Manutenção #${String(c.id).padStart(4,'0')}`, margin, y);
     y += 3; doc.setDrawColor(229, 231, 235); doc.setLineWidth(0.5); doc.line(margin, y, pageW - margin, y);
@@ -725,6 +731,7 @@ window.addEventListener('firebaseReady', () => {
       doc.setTextColor(31, 41, 55); doc.setFont('helvetica', 'bold'); doc.text(item[0], margin + 3, y + 5.5);
       doc.setFont('helvetica', 'normal'); doc.text(String(item[1]).substring(0, 90), margin + 58, y + 5.5); y += 8;
     });
+
     y += 8; doc.setTextColor(239, 68, 68); doc.setFont('helvetica', 'bold'); doc.setFontSize(11); doc.text('DESCRIÇÃO DO PROBLEMA', margin, y);
     y += 3; doc.setDrawColor(239, 68, 68); doc.setLineWidth(1); doc.line(margin, y, margin + 30, y);
     y += 5; doc.setTextColor(31, 41, 55); doc.setFont('helvetica', 'normal'); doc.setFontSize(10);
@@ -744,6 +751,7 @@ window.addEventListener('firebaseReady', () => {
     doc.save(`Comanda_${String(c.id).padStart(4,'0')}.pdf`);
   }
 
+  
   try { const s = sessionStorage.getItem('usuarioLogado'); if(s) userLogado = JSON.parse(s); } catch(e){}
   const now = new Date(); now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
   $('dataHora').value = now.toISOString().slice(0,16);
@@ -759,6 +767,10 @@ window.addEventListener('firebaseReady', () => {
 </script>
 </body>
 </html>
+
+
+
+
 
 
 
